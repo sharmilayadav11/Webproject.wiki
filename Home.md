@@ -10,4 +10,5 @@ It uses API from porssisahko.net to get current prices of electricity. https://a
 In this posGres is used via docker container.
 
 This is how our page looks:
+
 <img width="1438" alt="Screenshot 2024-10-18 at 11 19 42" src="https://github.com/user-attachments/assets/11e7aae0-1265-4f83-b08b-8dd00dab175e">
